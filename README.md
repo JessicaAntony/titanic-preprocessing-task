@@ -30,7 +30,7 @@ This project involves preprocessing the Titanic dataset to prepare it for furthe
 
 ## Files Included
 
-- `Assignment8.ipynb` – Jupyter notebook containing all preprocessing steps.
+- `Titanic.ipynb` – Jupyter notebook containing all preprocessing steps.
 - `titanic.csv` – Original dataset.
 - `README.md` – Project documentation.
 
